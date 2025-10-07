@@ -1,0 +1,7 @@
+Name,Description,Severity,Host,Port,Status,Mitigation,CVE_ID
+SQL Injection in Login Form,The login form is vulnerable to SQL injection attacks,Critical,192.168.1.100,80,Discovered,Update input validation and use parameterized queries,CVE-2023-1234
+Outdated Apache Server,Apache server version is outdated and contains known vulnerabilities,High,192.168.1.101,80,Discovered,Update Apache to latest version,CVE-2023-5678
+Open SSH Port,SSH service is running on default port,Medium,192.168.1.102,22,Discovered,Change SSH port and implement key-based authentication,
+Weak SSL Configuration,SSL configuration uses weak ciphers,Medium,192.168.1.103,443,Discovered,Update SSL configuration to use strong ciphers,
+Information Disclosure,Server banner reveals version information,Low,192.168.1.104,80,Discovered,Configure server to hide version information,
+
